@@ -1,0 +1,1 @@
+import{j as t,O as o}from"./index-Cu86Zd30.js";import{A as u,R as s}from"./AuthContext-B0fIRj7r.js";import"./config-a_oxtaVN.js";function m(){return t.jsx(u,{children:t.jsx(o,{})})}function x({children:r,redirectTo:e}){return t.jsx(s,{redirectTo:e,children:r})}export{x as Protected,m as default};

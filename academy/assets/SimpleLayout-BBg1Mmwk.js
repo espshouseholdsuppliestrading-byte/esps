@@ -1,0 +1,1 @@
+import{j as s,H as i,F as r}from"./index-Cu86Zd30.js";function t({children:a,className:e=""}){return s.jsxs("div",{className:`page ${e}`,children:[s.jsx(i,{}),s.jsx("main",{id:"main",children:a}),s.jsx(r,{})]})}export{t as S};
